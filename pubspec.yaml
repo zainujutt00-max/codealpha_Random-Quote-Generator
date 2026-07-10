@@ -1,0 +1,65 @@
+name: randomquotegenerator
+description: "A beautiful Random Quote Generator — production-quality Flutter app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Storage
+  shared_preferences: ^2.3.2
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Animations
+  animate_do: ^3.3.4
+  flutter_staggered_animations: ^1.1.1
+  lottie: ^3.1.2
+
+  # Sharing & Sensors
+  share_plus: ^10.0.2
+  sensors_plus: ^6.1.1
+
+  # URL Launcher
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.1
+  flutter_launcher_icons: ^0.14.1
+
+# Native Splash Config
+flutter_native_splash:
+  color: "#1a1a2e"
+  color_dark: "#1a1a2e"
+  android_12:
+    color: "#1a1a2e"
+
+# Launcher Icons Config
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1a1a2e"
+  adaptive_icon_foreground: "assets/images/logo_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/quotes.json
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
